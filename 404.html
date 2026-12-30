@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f1117" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex, follow" />
+    <title>Redirecting — Asladdiin Abduqaadir Hub</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell page-shell--centered">
+      <section class="card card--featured redirect-card" aria-labelledby="page-title">
+        <span id="status-badge" class="redirect-card__badge">Smart Redirect</span>
+        <h1 id="page-title" class="redirect-card__title">Checking route…</h1>
+        <p id="page-desc" class="redirect-card__desc">
+          Looking up whether this path belongs to <strong>www.asladin.me</strong>.
+        </p>
+        <code id="route-path" class="redirect-card__path">/</code>
+
+        <div id="redirect-progress-wrap" class="progress-track" aria-hidden="true" hidden>
+          <div id="redirect-progress-fill" class="progress-fill"></div>
+        </div>
+
+        <div id="action-row" class="redirect-card__actions">
+          <a id="open-now-btn" class="btn btn--primary" href="https://www.asladin.me/">
+            Open www.asladin.me
+          </a>
+          <a id="hub-btn" class="btn btn--ghost" href="/">Go to Link Hub</a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span class="footer__meta">Served via GitHub Pages · Zero-Downtime Backup Hub</span>
+      </footer>
+    </main>
+
+    <script>
+      (function () {
+        "use strict";
+
+        var PORTFOLIO_ORIGIN = "https://www.asladin.me";
+        var KNOWN_ROUTES = [
+          "/about",
+          "/projects",
+          "/gallery",
+          "/contact",
+          "/resume",
+          "/github",
+          "/hire"
+        ];
+
+        var pathname = window.location.pathname || "/";
+        var fullSuffix = pathname + (window.location.search || "") + (window.location.hash || "");
+        var normalized = pathname.toLowerCase();
+
+        var isKnownRoute = KNOWN_ROUTES.some(function (route) {
+          return normalized === route || normalized === route + "/" || normalized.indexOf(route + "/") === 0;
+        });
+
+        var badge = document.getElementById("status-badge");
+        var title = document.getElementById("page-title");
+        var desc = document.getElementById("page-desc");
+        var routePath = document.getElementById("route-path");
+        var progressWrap = document.getElementById("redirect-progress-wrap");
+        var progressFill = document.getElementById("redirect-progress-fill");
+        var openNowBtn = document.getElementById("open-now-btn");
+        var hubBtn = document.getElementById("hub-btn");
+        var actionRow = document.getElementById("action-row");
+
+        routePath.textContent = fullSuffix;
+
+        if (!isKnownRoute) {
+          document.title = "Page Not Found — Asladdiin Abduqaadir Hub";
+          badge.textContent = "404 · Not Found";
+          badge.className = "redirect-card__badge redirect-card__badge--warn";
+          title.textContent = "That page isn’t on this backup hub";
+          desc.innerHTML =
+            "Try the <strong>Link Hub</strong> for APK downloads and verified links, or visit <strong>www.asladin.me</strong>.";
+          openNowBtn.href = PORTFOLIO_ORIGIN + "/";
+          openNowBtn.textContent = "Visit www.asladin.me";
+          hubBtn.href = "/";
+          hubBtn.textContent = "Back to Link Hub";
+          return;
+        }
+
+        var targetUrl = PORTFOLIO_ORIGIN + fullSuffix;
+        document.title = "Redirecting to www.asladin.me — Asladdiin Hub";
+        badge.textContent = "Smart Redirect";
+        title.textContent = "Redirecting in 2s…";
+        desc.textContent = "Forwarding to ";
+        var destStrong = document.createElement("strong");
+        destStrong.textContent = "www.asladin.me" + fullSuffix;
+        desc.appendChild(destStrong);
+        openNowBtn.href = targetUrl;
+        openNowBtn.textContent = "Open Now";
+        progressWrap.hidden = false;
+
+        var cancelBtn = document.createElement("button");
+        cancelBtn.type = "button";
+        cancelBtn.className = "btn btn--ghost";
+        cancelBtn.textContent = "Cancel — Go to Link Hub";
+        actionRow.replaceChild(cancelBtn, hubBtn);
+
+        var durationMs = 2000;
+        var startedAt = Date.now();
+        var canceled = false;
+
+        var timerId = window.setInterval(function () {
+          if (canceled) return;
+          var elapsed = Date.now() - startedAt;
+          var remaining = Math.max(0, durationMs - elapsed);
+          var seconds = Math.ceil(remaining / 1000);
+          var pct = Math.min(100, (elapsed / durationMs) * 100);
+
+          progressFill.style.width = pct + "%";
+          title.textContent = remaining > 0 ? "Redirecting in " + seconds + "s…" : "Redirecting…";
+
+          if (remaining <= 0) {
+            window.clearInterval(timerId);
+            window.location.replace(targetUrl);
+          }
+        }, 60);
+
+        cancelBtn.addEventListener("click", function () {
+          canceled = true;
+          window.clearInterval(timerId);
+          progressWrap.hidden = true;
+          badge.textContent = "Redirect Canceled";
+          badge.className = "redirect-card__badge redirect-card__badge--warn";
+          title.textContent = "Staying on GitHub Pages";
+          desc.textContent = "You canceled the redirect. Open the destination directly or return to the Link Hub.";
+          var backLink = document.createElement("a");
+          backLink.className = "btn btn--ghost";
+          backLink.href = "/";
+          backLink.textContent = "Go to Link Hub";
+          actionRow.replaceChild(backLink, cancelBtn);
+        });
+      })();
+    </script>
+  </body>
+</html>
