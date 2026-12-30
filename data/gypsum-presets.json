@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "note": "Editable local estimate defaults for residential gypsum ceiling work (e.g. Babile, Oromia). Update unit prices to match current local market rates.",
+  "currency": "ETB",
+  "board": {
+    "label": "Standard Gypsum Plasterboard",
+    "lengthM": 1.2,
+    "widthM": 0.6,
+    "areaM2": 0.72
+  },
+  "waste": {
+    "defaultPercent": 10,
+    "minPercent": 5,
+    "maxPercent": 15
+  },
+  "gypsumBagKg": 25,
+  "cornicePieceLengthM": 2.0,
+  "ceilingTypes": {
+    "flat": {
+      "label": "Flat Ceiling",
+      "labelOm": "Saqafa Diriiraa",
+      "areaMultiplier": 1.0,
+      "gypsumKgPerM2": 2.2,
+      "fiberKgPerM2": 0.18,
+      "waterLitersPerKgGypsum": 0.68,
+      "corniceMultiplier": 1.0,
+      "laborMultiplier": 1.0
+    },
+    "parabolic": {
+      "label": "Parabolic Drop Ceiling",
+      "labelOm": "Saqafa Parabolikii (Drop)",
+      "areaMultiplier": 1.28,
+      "gypsumKgPerM2": 3.1,
+      "fiberKgPerM2": 0.25,
+      "waterLitersPerKgGypsum": 0.7,
+      "corniceMultiplier": 1.35,
+      "laborMultiplier": 1.45
+    },
+    "cornice": {
+      "label": "Perimeter Cornice",
+      "labelOm": "Koornisii Naannoo",
+      "areaMultiplier": 0.22,
+      "gypsumKgPerM2": 2.6,
+      "fiberKgPerM2": 0.22,
+      "waterLitersPerKgGypsum": 0.68,
+      "corniceMultiplier": 1.05,
+      "laborMultiplier": 0.75
+    }
+  },
+  "lightingDefaults": {
+    "spotsPerCircuit": 4,
+    "wireMetersPerSpot": 3.5,
+    "dimmerSwitchPerCircuit": 1
+  },
+  "editableUnitPricesETB": {
+    "boardPerPiece": 450,
+    "gypsumPerKg": 42,
+    "fiberPerKg": 260,
+    "cornicePer2mPiece": 220,
+    "spotLightUnit": 550,
+    "wirePerMeter": 55,
+    "dimmerSwitchUnit": 650,
+    "laborPerM2": 380
+  }
+}

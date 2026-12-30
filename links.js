@@ -1,16 +1,25 @@
 /* ==========================================================================
-   links.js — Single place to edit your social links, projects, and APK repos
-   --------------------------------------------------------------------------
-   Only verified URLs from GitHub (Asladdiin92/Asladdiin92) and portfolio
-   records are active below. Uncomment optional slots once you paste your
-   exact verified URLs.
+   links.js — Single place to edit your social links, projects, APK repos,
+   and optional cookieless analytics (Umami Cloud / GoatCounter).
    ========================================================================== */
 
 window.HUB_CONFIG = {
   hubUrl: "https://asladdiin92.github.io/",
   portfolioUrl: "https://www.asladin.me/",
+  suuqakooPortalUrl: "https://suuqakoo.asladin.me/",
 
-  // Dynamic APK release endpoints (fetched via GitHub REST API + cached in sessionStorage)
+  // Optional cookieless analytics (inactive by default — zero requests when empty).
+  // Fill in either Umami Cloud OR GoatCounter to activate click tracking.
+  analytics: {
+    umami: {
+      websiteId: "", // e.g. "12345678-abcd-efgh-ijkl-1234567890ab"
+      scriptUrl: "https://cloud.umami.is/script.js"
+    },
+    goatcounter: {
+      endpoint: "" // e.g. "https://asladin.goatcounter.com/count"
+    }
+  },
+
   apks: {
     suuqakoo: {
       apiUrl: "https://api.github.com/repos/Asladdiin92/suuqakoo-releases/releases/latest",
@@ -23,7 +32,6 @@ window.HUB_CONFIG = {
     }
   },
 
-  // Featured public repositories shown on the hub
   projects: [
     {
       title: "Ethio IT ExitPrep",
@@ -49,68 +57,15 @@ window.HUB_CONFIG = {
     }
   ],
 
-  // Verified social & contact links
   socials: [
-    {
-      label: "GitHub",
-      handle: "Asladdiin92",
-      url: "https://github.com/Asladdiin92",
-      icon: "github"
-    },
-    {
-      label: "LinkedIn",
-      handle: "in/asladin",
-      url: "https://www.linkedin.com/in/asladin",
-      icon: "linkedin"
-    },
-    {
-      label: "X (Twitter)",
-      handle: "@asladin15",
-      url: "https://x.com/asladin15",
-      icon: "x"
-    },
-    {
-      label: "TikTok",
-      handle: "@asladdiinabduqaadir",
-      url: "https://www.tiktok.com/@asladdiinabduqaadir",
-      icon: "tiktok"
-    },
-    {
-      // NOTE: From portfolio-main.zip Contact.tsx/SocialLink.ts.
-      // Your GitHub social_accounts currently points to a share post URL
-      // (https://web.facebook.com/share/p/1D5MaiDJFF/) — verify this profile link.
-      label: "Facebook",
-      handle: "facebook.com/asladdiin",
-      url: "https://facebook.com/asladdiin",
-      icon: "facebook"
-    },
-    {
-      label: "Email",
-      handle: "asladdiinabduqaadir@gmail.com",
-      url: "mailto:asladdiinabduqaadir@gmail.com",
-      icon: "mail",
-      internal: true
-    }
-
-    // ── Optional slots (uncomment after adding your exact verified URL) ──
-    // {
-    //   label: "YouTube",
-    //   handle: "@YOUR_HANDLE",
-    //   url: "https://www.youtube.com/@YOUR_HANDLE",
-    //   icon: "youtube"
-    // },
-    // {
-    //   label: "Telegram",
-    //   handle: "@YOUR_HANDLE",
-    //   url: "https://t.me/YOUR_HANDLE",
-    //   icon: "telegram"
-    // },
-    // {
-    //   label: "Phone",
-    //   handle: "+251 992 947 709",
-    //   url: "tel:+251992947709",
-    //   icon: "phone",
-    //   internal: true
-    // }
+    { label: "GitHub", handle: "Asladdiin92", url: "https://github.com/Asladdiin92", icon: "github" },
+    { label: "LinkedIn", handle: "in/asladin", url: "https://www.linkedin.com/in/asladin", icon: "linkedin" },
+    { label: "X (Twitter)", handle: "@asladin15", url: "https://x.com/asladin15", icon: "x" },
+    { label: "TikTok", handle: "@asladdiinabduqaadir", url: "https://www.tiktok.com/@asladdiinabduqaadir", icon: "tiktok" },
+    { label: "Facebook", handle: "facebook.com/asladdiin", url: "https://facebook.com/asladdiin", icon: "facebook" },
+    { label: "Email", handle: "asladdiinabduqaadir@gmail.com", url: "mailto:asladdiinabduqaadir@gmail.com", icon: "mail", internal: true }
+    // Optional slots (uncomment after adding your exact verified URL):
+    // { label: "YouTube", handle: "@YOUR_HANDLE", url: "https://www.youtube.com/@YOUR_HANDLE", icon: "youtube" },
+    // { label: "Telegram", handle: "@YOUR_HANDLE", url: "https://t.me/YOUR_HANDLE", icon: "telegram" }
   ]
 };

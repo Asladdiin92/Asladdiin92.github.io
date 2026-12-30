@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f1117" />
+    <meta name="color-scheme" content="dark" />
+    <title>Offline Gypsum &amp; Ceiling Estimator — Asladdiin92 Hub</title>
+    <meta name="description" content="Field-ready offline residential gypsum ceiling estimator for Babile, Oromia: multi-room 1.2m×0.6m boards, powder, fiber, lighting, editable ETB unit prices, WhatsApp EN/OM quote, and JSON backup." />
+    <link rel="manifest" href="../manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="./gypsum.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <main id="main-content" class="page-shell page-shell--wide">
+      <nav class="topbar" aria-label="Hub navigation">
+        <div class="topbar__nav">
+          <a class="chip-btn" href="../">← Hub</a>
+          <a class="chip-btn" href="../stats/">Stats</a>
+          <a class="chip-btn chip-btn--active" href="./" aria-current="page">Gypsum</a>
+        </div>
+        <div class="topbar__controls">
+          <span class="backup-tag">Offline-First Tool</span>
+        </div>
+      </nav>
+
+      <header class="page-title-row">
+        <div>
+          <h1 class="page-title">Gypsum &amp; Ceiling Estimator</h1>
+          <p class="page-sub">Multi-room residential ceiling takeoff (<span style="font-family:var(--font-mono)">1.2m × 0.6m = 0.72 m²</span> boards), 3-wire lighting, and ETB quotes — works 100% offline.</p>
+        </div>
+        <div class="form-field no-print" style="min-width:210px">
+          <label for="job-name-input">Client / Job Name</label>
+          <input id="job-name-input" class="input-ctl" type="text" placeholder="e.g. Babile Villa Living Wing" value="Babile Residence Estimate" />
+        </div>
+      </header>
+
+      <div class="gypsum-layout">
+        <!-- Left column: Room Builder & Waste Slider -->
+        <div style="display:flex;flex-direction:column;gap:16px;min-width:0">
+          <section class="card" aria-labelledby="rooms-heading" style="display:flex;flex-direction:column;gap:12px">
+            <div class="section__head" style="padding:0">
+              <h2 id="rooms-heading" class="section__title">Rooms Builder</h2>
+              <button id="add-room-btn" class="btn btn--primary btn--sm no-print" type="button">+ Add Room</button>
+            </div>
+            <div id="rooms-container" style="display:flex;flex-direction:column;gap:10px"></div>
+
+            <div style="padding-top:10px;border-top:1px solid var(--border)">
+              <div class="section__head" style="padding:0;margin-bottom:6px">
+                <label for="waste-slider" class="section__title" style="cursor:pointer">Waste Margin</label>
+                <span id="waste-val" class="slider-val">10%</span>
+              </div>
+              <div class="slider-row no-print">
+                <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--muted)">5%</span>
+                <input id="waste-slider" type="range" min="5" max="15" step="1" value="10" aria-label="Waste margin percentage" />
+                <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--muted)">15%</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Editable ETB Unit Prices -->
+          <section class="card no-print" aria-labelledby="prices-heading" style="display:flex;flex-direction:column;gap:12px">
+            <div class="section__head" style="padding:0">
+              <h2 id="prices-heading" class="section__title">Editable ETB Unit Prices</h2>
+              <button id="reset-prices-btn" class="btn btn--ghost btn--sm" type="button">Reset Defaults</button>
+            </div>
+            <p class="notice-bar">Editable local estimates (ETB) — verify and adjust to current Babile / Harar market prices before quoting clients.</p>
+            <div id="prices-grid" class="price-grid"></div>
+          </section>
+        </div>
+
+        <!-- Right column: Totals, Cost Breakdown & Exports -->
+        <div style="display:flex;flex-direction:column;gap:16px;min-width:0">
+          <section class="card" aria-labelledby="summary-heading" style="display:flex;flex-direction:column;gap:14px">
+            <div class="section__head" style="padding:0">
+              <h2 id="summary-heading" class="section__title">Material Summary</h2>
+              <span id="total-area-meta" class="section__meta">0 m²</span>
+            </div>
+
+            <div class="total-banner">
+              <span class="total-banner__label">Estimated Total</span>
+              <span id="grand-total-etb" class="total-banner__val">0 ETB</span>
+            </div>
+
+            <div id="material-summary" class="summary-grid"></div>
+
+            <div style="padding-top:12px;border-top:1px solid var(--border)">
+              <h3 class="section__title" style="margin-bottom:10px">Cost Breakdown</h3>
+              <div class="breakdown-wrap">
+                <div id="cost-donut"></div>
+                <div id="cost-legend" class="breakdown-legend"></div>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="cost-table">
+                <thead>
+                  <tr><th>Room</th><th class="num">Area</th><th class="num">Boards</th><th class="num">Cost (ETB)</th></tr>
+                </thead>
+                <tbody id="room-cost-tbody"></tbody>
+              </table>
+            </div>
+
+            <div class="no-print" style="display:flex;flex-direction:column;gap:8px;padding-top:10px;border-top:1px solid var(--border)">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
+                <span class="section__title">Client Quote Export</span>
+                <div class="lang-toggle" role="group" aria-label="Quote language">
+                  <button id="quote-lang-en" type="button" aria-pressed="true">EN</button>
+                  <button id="quote-lang-om" type="button" aria-pressed="false">OM</button>
+                </div>
+              </div>
+              <div class="action-row">
+                <button id="copy-quote-btn" class="btn btn--emerald btn--sm btn--grow" type="button">Copy WhatsApp Quote</button>
+                <button id="print-quote-btn" class="btn btn--ghost btn--sm" type="button">Print / PDF</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Offline Job Storage & JSON Backup -->
+          <section class="card no-print" aria-labelledby="jobs-heading" style="display:flex;flex-direction:column;gap:12px">
+            <div class="section__head" style="padding:0">
+              <h2 id="jobs-heading" class="section__title">Saved Offline Jobs</h2>
+              <button id="save-job-btn" class="btn btn--primary btn--sm" type="button">Save Current Job</button>
+            </div>
+            <div id="saved-jobs-list" class="job-list"></div>
+            <div class="action-row" style="padding-top:8px;border-top:1px solid var(--border)">
+              <button id="export-json-btn" class="btn btn--ghost btn--sm btn--grow" type="button">Export .json Backup</button>
+              <label class="btn btn--ghost btn--sm btn--grow" style="cursor:pointer">
+                Import .json Backup
+                <input id="import-json-input" type="file" accept=".json,application/json" hidden />
+              </label>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <p style="margin:0"><a href="../">← Back to Link Hub</a> · <a href="../stats/">Open Live Stats</a></p>
+        <span class="footer__meta">Saved locally in your browser · Works 100% offline</span>
+      </footer>
+    </main>
+
+    <div id="gypsum-toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script src="./gypsum.js" defer></script>
+  </body>
+</html>

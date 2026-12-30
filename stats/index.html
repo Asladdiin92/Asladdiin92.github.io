@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f1117" />
+    <meta name="color-scheme" content="dark" />
+    <title>Live Engineering &amp; APK Telemetry — Asladdiin92 Hub</title>
+    <meta name="description" content="Real GitHub repository stats, byte-weighted languages, Suuqa-Koo APK download telemetry, live uptime probes, and raw JSON API inspector." />
+    <link rel="manifest" href="../manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="./stats.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <main id="main-content" class="page-shell page-shell--wide">
+      <nav class="topbar" aria-label="Hub navigation">
+        <div class="topbar__nav">
+          <a class="chip-btn" href="../">← Hub</a>
+          <a class="chip-btn chip-btn--active" href="./" aria-current="page">Stats</a>
+          <a class="chip-btn" href="../gypsum/">Gypsum</a>
+        </div>
+        <div class="topbar__controls">
+          <span id="last-synced-pill" class="backup-tag">Syncing…</span>
+        </div>
+      </nav>
+
+      <header class="page-title-row">
+        <div>
+          <h1 class="page-title">Live Engineering &amp; APK Telemetry</h1>
+          <p class="page-sub">Zero-bundler analytics powered strictly by static JSON refreshed every 6 hours via GitHub Actions.</p>
+        </div>
+        <a id="stats-apk-cta" class="btn btn--emerald btn--sm" href="https://github.com/Asladdiin92/suuqakoo-releases/releases/latest" target="_blank" rel="noopener noreferrer">Download Latest APK</a>
+      </header>
+
+      <!-- KPI Overview Row -->
+      <section class="kpi-grid" aria-label="Key metrics">
+        <div class="kpi-card">
+          <span class="kpi-card__label">Total APK Downloads</span>
+          <span id="kpi-downloads" class="kpi-card__val">—</span>
+          <span id="kpi-downloads-sub" class="kpi-card__sub">Suuqa-Koo releases</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Public Repositories</span>
+          <span id="kpi-repos" class="kpi-card__val">—</span>
+          <span id="kpi-repos-sub" class="kpi-card__sub">Non-fork sources</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Total Stars</span>
+          <span id="kpi-stars" class="kpi-card__val">—</span>
+          <span id="kpi-followers-sub" class="kpi-card__sub">GitHub followers</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Last Synced</span>
+          <span id="kpi-synced" class="kpi-card__val" style="font-size:1.05rem">—</span>
+          <span id="kpi-last-repo" class="kpi-card__sub">Latest repo</span>
+        </div>
+      </section>
+
+      <!-- Infrastructure Uptime -->
+      <section class="section" aria-labelledby="uptime-heading">
+        <div class="section__head">
+          <h2 id="uptime-heading" class="section__title">Live Infrastructure Uptime</h2>
+          <span class="section__meta">Probed every 6h</span>
+        </div>
+        <div id="uptime-grid" class="uptime-grid"></div>
+      </section>
+
+      <!-- APK Release Telemetry -->
+      <section class="section" aria-labelledby="apk-telemetry-heading">
+        <div class="section__head">
+          <h2 id="apk-telemetry-heading" class="section__title">Suuqa-Koo APK Release Telemetry</h2>
+          <span id="apk-latest-meta" class="section__meta">GitHub Releases</span>
+        </div>
+        <div class="card" style="display:flex;flex-direction:column;gap:16px">
+          <div id="apk-chart-wrap" class="chart-wrap"></div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Version</th>
+                  <th>Released</th>
+                  <th class="num">Size</th>
+                  <th class="num">Downloads</th>
+                  <th>Notes</th>
+                </tr>
+              </thead>
+              <tbody id="apk-history-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Languages & Repo Explorer -->
+      <section class="section" aria-labelledby="lang-heading">
+        <div class="section__head">
+          <h2 id="lang-heading" class="section__title">Language Distribution &amp; Repo Explorer</h2>
+          <span class="section__meta">Byte-weighted (non-fork)</span>
+        </div>
+        <div class="card" style="display:flex;flex-direction:column;gap:14px">
+          <div>
+            <div id="lang-bar" class="lang-bar" role="img" aria-label="Language distribution bar"></div>
+            <div id="lang-legend" class="lang-legend"></div>
+          </div>
+          <div class="filter-bar">
+            <input id="repo-search" class="field-input" type="search" placeholder="Search repositories…" aria-label="Search repositories" />
+            <select id="repo-lang-filter" class="field-select" aria-label="Filter by language">
+              <option value="all">All languages</option>
+            </select>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Repository</th>
+                  <th>Language</th>
+                  <th class="num">Stars</th>
+                  <th>Last Pushed</th>
+                </tr>
+              </thead>
+              <tbody id="repo-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12-Week Public Activity Pulse -->
+      <section class="section" aria-labelledby="activity-heading">
+        <div class="section__head">
+          <h2 id="activity-heading" class="section__title">12-Week Public Activity Pulse</h2>
+          <span class="section__meta">Public GitHub events</span>
+        </div>
+        <div class="card">
+          <div id="activity-grid" class="pulse-weeks"></div>
+          <p class="page-sub" style="margin-top:10px;font-size:0.78rem">
+            Shows real public GitHub API event counts per ISO week (zero fabricated commits). Private repos are excluded by design.
+          </p>
+        </div>
+      </section>
+
+      <!-- Live JSON API Inspector -->
+      <section class="section" aria-labelledby="inspector-heading">
+        <div class="section__head">
+          <h2 id="inspector-heading" class="section__title">Live JSON API Inspector</h2>
+          <span class="section__meta">Static /data/*.json endpoints</span>
+        </div>
+        <div class="card" style="display:flex;flex-direction:column;gap:12px">
+          <div class="json-toolbar">
+            <div class="json-tabs" role="tablist" aria-label="JSON files">
+              <button class="chip-btn chip-btn--active" type="button" data-json="analytics.json" role="tab" aria-selected="true">analytics.json</button>
+              <button class="chip-btn" type="button" data-json="releases.json" role="tab" aria-selected="false">releases.json</button>
+              <button class="chip-btn" type="button" data-json="profile.json" role="tab" aria-selected="false">profile.json</button>
+              <button class="chip-btn" type="button" data-json="gypsum-presets.json" role="tab" aria-selected="false">gypsum-presets.json</button>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <a id="json-raw-link" class="btn btn--ghost btn--sm" href="../data/analytics.json" target="_blank" rel="noopener noreferrer">Open Raw</a>
+              <button id="json-copy-btn" class="btn btn--primary btn--sm copy-btn" type="button" data-copied="false">Copy JSON</button>
+            </div>
+          </div>
+          <pre id="json-pre" class="json-pre">Loading JSON…</pre>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p style="margin:0"><a href="../">← Back to Link Hub</a> · <a href="../gypsum/">Open Gypsum Estimator</a> · <a href="https://www.asladin.me/" target="_blank" rel="noopener noreferrer">www.asladin.me</a></p>
+        <span class="footer__meta">Powered by static /data/*.json · Updated via GitHub Actions</span>
+      </footer>
+    </main>
+
+    <script src="./stats.js" defer></script>
+  </body>
+</html>

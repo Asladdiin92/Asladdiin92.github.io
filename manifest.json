@@ -1,0 +1,33 @@
+{
+  "name": "Asladdiin Abduqaadir — Hub & Offline Tools",
+  "short_name": "Asladdiin Hub",
+  "description": "Fast link-in-bio, Suuqa-Koo APK downloads, live engineering stats, and offline gypsum ceiling estimator.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Live Stats",
+      "short_name": "Stats",
+      "url": "/stats/",
+      "description": "GitHub & APK download telemetry"
+    },
+    {
+      "name": "Gypsum Estimator",
+      "short_name": "Gypsum",
+      "url": "/gypsum/",
+      "description": "Offline ceiling material & ETB quote tool"
+    }
+  ]
+}
