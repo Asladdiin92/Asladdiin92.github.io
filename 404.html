@@ -55,8 +55,12 @@
         var pathname = window.location.pathname || "/";
         var fullSuffix = pathname + (window.location.search || "") + (window.location.hash || "");
         var normalized = pathname.toLowerCase();
+        var LOCAL_PREFIXES = ["/stats", "/gypsum", "/data"];
+        var isLocalReserved = LOCAL_PREFIXES.some(function (prefix) {
+          return normalized === prefix || normalized.indexOf(prefix + "/") === 0;
+        });
 
-        var isKnownRoute = KNOWN_ROUTES.some(function (route) {
+        var isKnownRoute = !isLocalReserved && KNOWN_ROUTES.some(function (route) {
           return normalized === route || normalized === route + "/" || normalized.indexOf(route + "/") === 0;
         });
 

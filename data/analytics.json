@@ -1,0 +1,379 @@
+{
+  "generatedAt": "2026-12-30T14:57:30.348Z",
+  "github": {
+    "username": "Asladdiin92",
+    "publicRepos": 29,
+    "nonForkRepos": 20,
+    "totalStars": 3,
+    "totalForks": 0,
+    "followers": 21,
+    "languages": [
+      {
+        "name": "JavaScript",
+        "bytes": 2619523,
+        "percent": 47.8,
+        "color": "#f1e05a"
+      },
+      {
+        "name": "TypeScript",
+        "bytes": 1236449,
+        "percent": 22.6,
+        "color": "#3178c6"
+      },
+      {
+        "name": "Python",
+        "bytes": 872508,
+        "percent": 15.9,
+        "color": "#3572a5"
+      },
+      {
+        "name": "Dart",
+        "bytes": 290073,
+        "percent": 5.3,
+        "color": "#00b4ab"
+      },
+      {
+        "name": "HTML",
+        "bytes": 181675,
+        "percent": 3.3,
+        "color": "#e34c26"
+      },
+      {
+        "name": "CSS",
+        "bytes": 125895,
+        "percent": 2.3,
+        "color": "#663399"
+      },
+      {
+        "name": "PLpgSQL",
+        "bytes": 59465,
+        "percent": 1.1,
+        "color": "#336791"
+      },
+      {
+        "name": "Java",
+        "bytes": 32452,
+        "percent": 0.6,
+        "color": "#b07219"
+      }
+    ],
+    "topRepos": [
+      {
+        "name": "Asladdiin92.github.io",
+        "description": "",
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-30T14:44:41Z",
+        "htmlUrl": "https://github.com/Asladdiin92/Asladdiin92.github.io",
+        "homepage": "http:///Asladdiin92.github.io/"
+      },
+      {
+        "name": "cipher-relay",
+        "description": "",
+        "language": "JavaScript",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-12-30T02:37:03Z",
+        "htmlUrl": "https://github.com/Asladdiin92/cipher-relay",
+        "homepage": null
+      },
+      {
+        "name": "Asladdiin92",
+        "description": "Config files for my GitHub profile.",
+        "language": "Python",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-12-29T23:58:37Z",
+        "htmlUrl": "https://github.com/Asladdiin92/Asladdiin92",
+        "homepage": "https://www.asladin.me/"
+      },
+      {
+        "name": "suuqakoo-releases",
+        "description": "Official public Suuqa-Koo Android APK releases for shopkeepers",
+        "language": "Other",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-26T15:31:14Z",
+        "htmlUrl": "https://github.com/Asladdiin92/suuqakoo-releases",
+        "homepage": null
+      },
+      {
+        "name": "SaaS_Learning_Exit_Exam_Platform",
+        "description": "",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-11-16T19:48:16Z",
+        "htmlUrl": "https://github.com/Asladdiin92/SaaS_Learning_Exit_Exam_Platform",
+        "homepage": "https://saa-s-learning-exit-exam-platform.vercel.app"
+      },
+      {
+        "name": "ethio_it_exitprep",
+        "description": "",
+        "language": "Dart",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-11-09T22:35:39Z",
+        "htmlUrl": "https://github.com/Asladdiin92/ethio_it_exitprep",
+        "homepage": null
+      }
+    ],
+    "repoCatalog": [
+      {
+        "name": "Asladdiin92.github.io",
+        "description": "",
+        "language": "HTML",
+        "stars": 0,
+        "pushedAt": "2026-12-30T14:44:41Z",
+        "htmlUrl": "https://github.com/Asladdiin92/Asladdiin92.github.io"
+      },
+      {
+        "name": "cipher-relay",
+        "description": "",
+        "language": "JavaScript",
+        "stars": 1,
+        "pushedAt": "2026-12-30T02:37:03Z",
+        "htmlUrl": "https://github.com/Asladdiin92/cipher-relay"
+      },
+      {
+        "name": "Asladdiin92",
+        "description": "Config files for my GitHub profile.",
+        "language": "Python",
+        "stars": 2,
+        "pushedAt": "2026-12-29T23:58:37Z",
+        "htmlUrl": "https://github.com/Asladdiin92/Asladdiin92"
+      },
+      {
+        "name": "suuqakoo-releases",
+        "description": "Official public Suuqa-Koo Android APK releases for shopkeepers",
+        "language": "Other",
+        "stars": 0,
+        "pushedAt": "2026-12-26T15:31:14Z",
+        "htmlUrl": "https://github.com/Asladdiin92/suuqakoo-releases"
+      },
+      {
+        "name": "SaaS_Learning_Exit_Exam_Platform",
+        "description": "",
+        "language": "TypeScript",
+        "stars": 0,
+        "pushedAt": "2026-11-16T19:48:16Z",
+        "htmlUrl": "https://github.com/Asladdiin92/SaaS_Learning_Exit_Exam_Platform"
+      },
+      {
+        "name": "ethio_it_exitprep",
+        "description": "",
+        "language": "Dart",
+        "stars": 0,
+        "pushedAt": "2026-11-09T22:35:39Z",
+        "htmlUrl": "https://github.com/Asladdiin92/ethio_it_exitprep"
+      },
+      {
+        "name": "Burka-Exam",
+        "description": "Ethiopian Entrance Exam practice Mobile App",
+        "language": "JavaScript",
+        "stars": 0,
+        "pushedAt": "2026-11-05T14:12:05Z",
+        "htmlUrl": "https://github.com/Asladdiin92/Burka-Exam"
+      },
+      {
+        "name": "uploded",
+        "description": "",
+        "language": "Other",
+        "stars": 0,
+        "pushedAt": "2026-10-26T19:55:49Z",
+        "htmlUrl": "https://github.com/Asladdiin92/uploded"
+      },
+      {
+        "name": "asladin",
+        "description": "",
+        "language": "Other",
+        "stars": 0,
+        "pushedAt": "2026-09-15T23:40:23Z",
+        "htmlUrl": "https://github.com/Asladdiin92/asladin"
+      },
+      {
+        "name": "it-inventory-system",
+        "description": "Multi-tenant inventory management system | Tech Stack: JavaScript, RBAC, IPAM, SSH, CI/CD | Scalable inventory operations",
+        "language": "JavaScript",
+        "stars": 0,
+        "pushedAt": "2026-09-13T15:26:59Z",
+        "htmlUrl": "https://github.com/Asladdiin92/it-inventory-system"
+      },
+      {
+        "name": "cci-materials",
+        "description": "",
+        "language": "Other",
+        "stars": 0,
+        "pushedAt": "2026-09-06T12:45:45Z",
+        "htmlUrl": "https://github.com/Asladdiin92/cci-materials"
+      },
+      {
+        "name": "skills-introduction-to-github",
+        "description": "My clone repository",
+        "language": "Other",
+        "stars": 0,
+        "pushedAt": "2026-08-27T12:21:05Z",
+        "htmlUrl": "https://github.com/Asladdiin92/skills-introduction-to-github"
+      },
+      {
+        "name": "weather-dashboard",
+        "description": "A responsive weather dashboard that fetches data from OpenWeatherMap API with current conditions and 5-day forecast",
+        "language": "Other",
+        "stars": 0,
+        "pushedAt": "2026-08-25T11:50:37Z",
+        "htmlUrl": "https://github.com/Asladdiin92/weather-dashboard"
+      },
+      {
+        "name": "chatbot-app",
+        "description": "",
+        "language": "Python",
+        "stars": 0,
+        "pushedAt": "2026-08-18T14:58:40Z",
+        "htmlUrl": "https://github.com/Asladdiin92/chatbot-app"
+      },
+      {
+        "name": "Inventory-management",
+        "description": "Industrial practice project ",
+        "language": "Other",
+        "stars": 0,
+        "pushedAt": "2026-08-06T18:29:25Z",
+        "htmlUrl": "https://github.com/Asladdiin92/Inventory-management"
+      },
+      {
+        "name": "harari-pcc-portal",
+        "description": "",
+        "language": "Other",
+        "stars": 0,
+        "pushedAt": "2026-07-04T19:57:15Z",
+        "htmlUrl": "https://github.com/Asladdiin92/harari-pcc-portal"
+      },
+      {
+        "name": "vb",
+        "description": "",
+        "language": "Other",
+        "stars": 0,
+        "pushedAt": "2026-04-07T12:33:53Z",
+        "htmlUrl": "https://github.com/Asladdiin92/vb"
+      },
+      {
+        "name": "Babile-Hotel",
+        "description": "",
+        "language": "Other",
+        "stars": 0,
+        "pushedAt": "2026-01-30T18:27:59Z",
+        "htmlUrl": "https://github.com/Asladdiin92/Babile-Hotel"
+      },
+      {
+        "name": "Hotel-management-system-",
+        "description": "Enterprise hotel management system | Tech Stack: Java | Hotel operations and reservation workflows",
+        "language": "Java",
+        "stars": 0,
+        "pushedAt": "2026-01-05T17:35:13Z",
+        "htmlUrl": "https://github.com/Asladdiin92/Hotel-management-system-"
+      },
+      {
+        "name": "Ai-studio-photo-editing-",
+        "description": "Ai studio photo editing all file",
+        "language": "Other",
+        "stars": 0,
+        "pushedAt": "2025-09-18T14:00:46Z",
+        "htmlUrl": "https://github.com/Asladdiin92/Ai-studio-photo-editing-"
+      }
+    ],
+    "activity": {
+      "weeks": [
+        {
+          "weekStart": "2026-10-12",
+          "events": 0,
+          "pushes": 0
+        },
+        {
+          "weekStart": "2026-10-19",
+          "events": 0,
+          "pushes": 0
+        },
+        {
+          "weekStart": "2026-10-26",
+          "events": 0,
+          "pushes": 0
+        },
+        {
+          "weekStart": "2026-11-02",
+          "events": 0,
+          "pushes": 0
+        },
+        {
+          "weekStart": "2026-11-09",
+          "events": 0,
+          "pushes": 0
+        },
+        {
+          "weekStart": "2026-11-16",
+          "events": 0,
+          "pushes": 0
+        },
+        {
+          "weekStart": "2026-11-23",
+          "events": 0,
+          "pushes": 0
+        },
+        {
+          "weekStart": "2026-11-30",
+          "events": 0,
+          "pushes": 0
+        },
+        {
+          "weekStart": "2026-12-07",
+          "events": 7,
+          "pushes": 2
+        },
+        {
+          "weekStart": "2026-12-14",
+          "events": 3,
+          "pushes": 0
+        },
+        {
+          "weekStart": "2026-12-21",
+          "events": 3,
+          "pushes": 0
+        },
+        {
+          "weekStart": "2026-12-28",
+          "events": 3,
+          "pushes": 1
+        }
+      ],
+      "lastShippedRepo": "Asladdiin92.github.io",
+      "lastShippedUrl": "https://github.com/Asladdiin92/Asladdiin92.github.io",
+      "lastPushedAt": "2026-12-30T14:44:41Z"
+    }
+  },
+  "uptime": [
+    {
+      "id": "portfolio",
+      "label": "Main Portfolio",
+      "url": "https://www.asladin.me/",
+      "status": "online",
+      "httpStatus": 200,
+      "latencyMs": 308
+    },
+    {
+      "id": "suuqakoo",
+      "label": "Suuqa-Koo Portal",
+      "url": "https://suuqakoo.asladin.me/",
+      "status": "online",
+      "httpStatus": 200,
+      "latencyMs": 173
+    },
+    {
+      "id": "portfolio-api",
+      "label": "Portfolio API (Render)",
+      "url": "https://portfolio-api-zc6g.onrender.com/api/health",
+      "status": "unreachable",
+      "httpStatus": 503,
+      "latencyMs": 295,
+      "note": "suspended"
+    }
+  ]
+}

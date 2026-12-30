@@ -5,34 +5,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#0f1117" />
     <meta name="color-scheme" content="dark" />
-    <title>Asladdiin Abduqaadir — Link Hub &amp; Android APK Downloads</title>
-    <meta name="description" content="Fast mobile link-in-bio, Suuqa-Koo Android APK downloads, featured GitHub projects, and always-online backup portal for www.asladin.me." />
+    <title>Asladdiin Abduqaadir — Link Hub, APK Downloads &amp; Offline Tools</title>
+    <meta name="description" content="Ultra-fast mobile link-in-bio, Suuqa-Koo Android APK downloads, live GitHub/APK telemetry (/stats/), offline gypsum ceiling estimator (/gypsum/), and backup hub for www.asladin.me." />
     <meta name="author" content="Asladdiin Abduqaadir" />
-    <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://asladdiin92.github.io/" />
+    <link rel="manifest" href="./manifest.json" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Asladdiin Abduqaadir Hub" />
-    <meta property="og:title" content="Asladdiin Abduqaadir — Links, APKs &amp; Portfolio Hub" />
-    <meta property="og:description" content="Download Suuqa-Koo APK, explore open-source projects, or jump straight to www.asladin.me." />
+    <meta property="og:title" content="Asladdiin Abduqaadir — Links, APKs &amp; Offline Tools" />
+    <meta property="og:description" content="Download Suuqa-Koo APK, inspect live stats, use the offline gypsum estimator, or jump to www.asladin.me." />
     <meta property="og:url" content="https://asladdiin92.github.io/" />
     <meta property="og:image" content="https://github.com/Asladdiin92.png" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:creator" content="@asladin15" />
-    <meta name="twitter:title" content="Asladdiin Abduqaadir — Links, APKs &amp; Portfolio Hub" />
-    <meta name="twitter:description" content="Download Suuqa-Koo APK, explore open-source projects, or jump straight to www.asladin.me." />
-    <meta name="twitter:image" content="https://github.com/Asladdiin92.png" />
-    <link rel="preconnect" href="https://github.com" />
-    <link rel="preconnect" href="https://avatars.githubusercontent.com" crossorigin />
-    <link rel="preconnect" href="https://api.github.com" crossorigin />
     <link rel="stylesheet" href="./styles.css" />
-    <script type="application/ld+json">
-      {"@context":"https://schema.org","@type":"Person","name":"Asladdiin Abduqaadir","alternateName":["Asladin","Asladdiin"],"url":"https://www.asladin.me/","image":"https://github.com/Asladdiin92.png","jobTitle":"Full-Stack & Android Developer","address":{"@type":"PostalAddress","addressRegion":"Oromia","addressCountry":"ET"},"sameAs":["https://github.com/Asladdiin92","https://www.linkedin.com/in/asladin","https://x.com/asladin15","https://www.tiktok.com/@asladdiinabduqaadir","https://facebook.com/asladdiin"]}
-    </script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <main id="main-content" class="page-shell">
+      <nav class="topbar" aria-label="Hub utilities">
+        <div class="topbar__nav">
+          <a class="chip-btn chip-btn--active" href="./" aria-current="page">Hub</a>
+          <a class="chip-btn" href="./stats/">Stats</a>
+          <a class="chip-btn" href="./gypsum/">Gypsum</a>
+        </div>
+        <div class="topbar__controls">
+          <button id="qr-open-btn" class="chip-btn" type="button" data-i18n="qrShare">QR Share</button>
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button id="lang-en" type="button" aria-pressed="true">EN</button>
+            <button id="lang-om" type="button" aria-pressed="false">OM</button>
+          </div>
+        </div>
+      </nav>
+
+      <div id="utm-banner" class="utm-banner" role="status" aria-live="polite" hidden>
+        <p id="utm-text" class="utm-banner__text"></p>
+        <button id="utm-close" class="utm-banner__close" type="button" aria-label="Dismiss welcome notice">×</button>
+      </div>
+
       <div id="redirect-banner" class="redirect-banner" role="status" aria-live="polite" hidden>
         <div class="redirect-banner__top">
           <p class="redirect-banner__text">Opening <code>www.asladin.me</code> in <strong id="redirect-countdown">1.5s</strong>…</p>
@@ -46,81 +56,125 @@
 
       <header class="hero">
         <div class="avatar-wrap">
-          <img id="avatar-img" class="avatar-img" src="https://github.com/Asladdiin92.png" width="88" height="88" alt="Asladdiin Abduqaadir avatar" decoding="async" fetchpriority="high" />
+          <img id="avatar-img" class="avatar-img" src="https://github.com/Asladdiin92.png" width="84" height="84" alt="Asladdiin Abduqaadir avatar" decoding="async" fetchpriority="high" />
           <span id="avatar-fallback" class="avatar-fallback" aria-hidden="true" hidden>AA</span>
         </div>
-        <div class="status-row"><span class="status-dot" aria-hidden="true"></span><span>Backup Hub · Always Online</span></div>
+        <div class="status-row"><span class="status-dot" aria-hidden="true"></span><span data-i18n="statusBadge">Backup Hub · Always Online</span></div>
         <h1 class="hero__name">Asladdiin Abduqaadir</h1>
-        <p class="hero__role">4th-Year IT Student · Full-Stack &amp; Android Developer · Oromia, Ethiopia</p>
-        <p class="hero__bio">From a 4GB phone in Termux to shipping offline-first Android apps &amp; full-stack systems.</p>
+        <p class="hero__role" data-i18n="role">4th-Year IT Student · Full-Stack &amp; Android Developer · Oromia, Ethiopia</p>
+        <p class="hero__bio" data-i18n="bio">From a 4GB phone in Termux to shipping offline-first Android apps &amp; full-stack systems.</p>
       </header>
+
+      <section class="section" aria-label="Live Telemetry Pulse">
+        <div class="pulse-grid">
+          <div class="pulse-pill">
+            <span class="pulse-pill__label">APK Downloads</span>
+            <span id="pulse-downloads" class="pulse-pill__val">—</span>
+          </div>
+          <div class="pulse-pill">
+            <span class="pulse-pill__label">Repos &amp; Top</span>
+            <span id="pulse-repos" class="pulse-pill__val">—</span>
+          </div>
+          <div class="pulse-pill">
+            <span class="pulse-pill__label">Last Shipped</span>
+            <span id="pulse-last-repo" class="pulse-pill__val">—</span>
+          </div>
+          <div class="pulse-pill">
+            <span class="pulse-pill__label">asladin.me</span>
+            <span id="pulse-uptime" class="pulse-pill__val"><span class="status-dot" aria-hidden="true"></span><span>Checking</span></span>
+          </div>
+        </div>
+      </section>
 
       <section class="section" aria-labelledby="portfolio-heading">
         <div class="section__head">
-          <h2 id="portfolio-heading" class="section__title">Main Portfolio</h2>
-          <span class="section__meta">Primary site</span>
+          <h2 id="portfolio-heading" class="section__title" data-i18n="sectionPortfolio">Main Portfolio</h2>
+          <span class="section__meta" data-i18n="primarySite">Primary site</span>
         </div>
         <article class="card card--featured">
           <div class="featured__top">
-            <span class="featured__label">Full-Stack Showcase</span>
-            <span class="backup-tag">Backup Mode · 24/7</span>
+            <span class="featured__label" data-i18n="portfolioBadge">Full-Stack Showcase</span>
+            <span class="backup-tag" data-i18n="backupMode">Backup Mode · 24/7</span>
           </div>
           <h3 class="featured__title">www.asladin.me</h3>
-          <p class="featured__desc">Case studies, engineering story, and live demos. This page stays online 24/7 as a direct backup during maintenance.</p>
+          <p class="featured__desc" data-i18n="portfolioDesc">Case studies, engineering story, and live demos. This page stays online 24/7 as a direct backup during maintenance.</p>
           <div class="featured__cta-row">
-            <a class="btn btn--primary btn--grow" href="https://www.asladin.me/" target="_blank" rel="noopener noreferrer">
-              <span>Open www.asladin.me</span>
+            <a class="btn btn--primary btn--grow" href="https://www.asladin.me/" target="_blank" rel="noopener noreferrer" data-track="portfolio-open">
+              <span data-i18n="openPortfolio">Open www.asladin.me</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
             </a>
           </div>
           <nav class="pill-nav" aria-label="Portfolio quick jumps">
-            <a class="pill" href="https://www.asladin.me/about" target="_blank" rel="noopener noreferrer"><span>10-Chapter Story</span><span class="pill__route">/about</span></a>
-            <a class="pill" href="https://www.asladin.me/projects" target="_blank" rel="noopener noreferrer"><span>Projects</span><span class="pill__route">/projects</span></a>
-            <a class="pill" href="https://www.asladin.me/contact" target="_blank" rel="noopener noreferrer"><span>Contact</span><span class="pill__route">/contact</span></a>
+            <a class="pill" href="https://www.asladin.me/about" target="_blank" rel="noopener noreferrer"><span data-i18n="pillAbout">10-Chapter Story</span><span class="pill__route">/about</span></a>
+            <a class="pill" href="https://www.asladin.me/projects" target="_blank" rel="noopener noreferrer"><span data-i18n="pillProjects">Projects</span><span class="pill__route">/projects</span></a>
+            <a class="pill" href="https://www.asladin.me/contact" target="_blank" rel="noopener noreferrer"><span data-i18n="pillContact">Contact</span><span class="pill__route">/contact</span></a>
           </nav>
         </article>
       </section>
 
+      <section class="section" aria-labelledby="tools-heading">
+        <div class="section__head">
+          <h2 id="tools-heading" class="section__title" data-i18n="sectionTools">Live Hub Tools</h2>
+          <span class="section__meta" data-i18n="toolsMeta">Static · Offline-ready</span>
+        </div>
+        <div class="tools-grid">
+          <a class="tool-card" href="./stats/" data-track="open-stats">
+            <div class="tool-card__top">
+              <h3 class="tool-card__title" data-i18n="statsTitle">Live Engineering &amp; APK Stats</h3>
+              <span class="badge badge--indigo">/stats/</span>
+            </div>
+            <p class="tool-card__desc" data-i18n="statsDesc">Real GitHub telemetry, release downloads, uptime probes, and JSON API inspector.</p>
+          </a>
+          <a class="tool-card" href="./gypsum/" data-track="open-gypsum">
+            <div class="tool-card__top">
+              <h3 class="tool-card__title" data-i18n="gypsumTitle">Gypsum &amp; Ceiling Estimator</h3>
+              <span class="badge badge--emerald">/gypsum/</span>
+            </div>
+            <p class="tool-card__desc" data-i18n="gypsumDesc">Offline multi-room board, powder, fiber, lighting, and ETB quote calculator for Babile.</p>
+          </a>
+        </div>
+      </section>
+
       <section class="section" aria-labelledby="apk-heading">
         <div class="section__head">
-          <h2 id="apk-heading" class="section__title">Android APK Downloads</h2>
-          <span class="section__meta">Live Releases</span>
+          <h2 id="apk-heading" class="section__title" data-i18n="sectionApk">Android APK Downloads</h2>
+          <span class="section__meta" data-i18n="apkMeta">Live Releases</span>
         </div>
         <div class="apk-grid">
           <article class="apk-card">
             <div class="apk-card__head">
               <div class="apk-card__id">
-                <span class="apk-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span>
+                <span class="apk-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span>
                 <div>
                   <h3 class="apk-card__title">Suuqa-Koo</h3>
-                  <p class="apk-card__subtitle">Merchant Credit Ledger</p>
+                  <p class="apk-card__subtitle" data-i18n="suuqaSub">Merchant Credit Ledger</p>
                 </div>
               </div>
               <span id="suuqakoo-version" class="badge badge--emerald">Latest</span>
             </div>
-            <p class="apk-card__desc">Offline-first Android shop ledger supporting Afaan Oromoo, Amharic, and English.</p>
-            <div class="apk-card__meta"><span id="suuqakoo-size">Fetching latest APK…</span></div>
+            <p class="apk-card__desc" data-i18n="suuqaDesc">Offline-first Android shop ledger supporting Afaan Oromoo, Amharic, and English.</p>
+            <div class="apk-card__meta"><span id="suuqakoo-size">Loading release telemetry…</span></div>
             <div class="apk-card__actions">
-              <a class="btn btn--emerald btn--sm btn--grow" href="https://suuqakoo.asladin.me/" target="_blank" rel="noopener noreferrer">Official Page</a>
-              <a id="suuqakoo-apk-btn" class="btn btn--ghost btn--sm btn--grow" href="https://github.com/Asladdiin92/suuqakoo-releases/releases/latest" target="_blank" rel="noopener noreferrer"><span id="suuqakoo-apk-label">Direct APK</span></a>
+              <a class="btn btn--emerald btn--sm btn--grow" href="https://suuqakoo.asladin.me/" target="_blank" rel="noopener noreferrer" data-track="suuqakoo-portal" data-i18n="officialPage">Official Page</a>
+              <a id="suuqakoo-apk-btn" class="btn btn--ghost btn--sm btn--grow" href="https://github.com/Asladdiin92/suuqakoo-releases/releases/latest" target="_blank" rel="noopener noreferrer" data-track="suuqakoo-apk"><span id="suuqakoo-apk-label" data-i18n="directApk">Direct APK</span></a>
             </div>
           </article>
 
           <article class="apk-card apk-card--neutral">
             <div class="apk-card__head">
               <div class="apk-card__id">
-                <span class="apk-icon apk-icon--indigo" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 18h.01"/></svg></span>
+                <span class="apk-icon apk-icon--indigo" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 18h.01"/></svg></span>
                 <div>
                   <h3 class="apk-card__title">Asladdiin Portfolio</h3>
-                  <p class="apk-card__subtitle">Offline Android App</p>
+                  <p class="apk-card__subtitle" data-i18n="portfolioAppSub">Offline Android App</p>
                 </div>
               </div>
               <span id="portfolio-apk-badge" class="badge badge--muted">Checking</span>
             </div>
-            <p class="apk-card__desc">Portable Android build for offline browsing of projects, story, and contact details.</p>
+            <p class="apk-card__desc" data-i18n="portfolioAppDesc">Portable Android build for offline browsing of projects, story, and contact details.</p>
             <div class="apk-card__meta"><span id="portfolio-apk-size">Checks GitHub Releases</span></div>
             <div class="apk-card__actions">
-              <a id="portfolio-apk-btn" class="btn btn--disabled btn--sm btn--grow" href="https://github.com/Asladdiin92/portfolio/releases" target="_blank" rel="noopener noreferrer"><span id="portfolio-apk-label">Coming Soon · Releases</span></a>
+              <a id="portfolio-apk-btn" class="btn btn--disabled btn--sm btn--grow" href="https://github.com/Asladdiin92/portfolio/releases" target="_blank" rel="noopener noreferrer" data-track="portfolio-releases"><span id="portfolio-apk-label" data-i18n="comingSoonReleases">Coming Soon · Releases</span></a>
             </div>
           </article>
         </div>
@@ -128,37 +182,51 @@
 
       <section class="section" aria-labelledby="projects-heading">
         <div class="section__head">
-          <h2 id="projects-heading" class="section__title">Featured Public Projects</h2>
-          <a class="section__meta" href="https://github.com/Asladdiin92?tab=repositories" target="_blank" rel="noopener noreferrer">All repos →</a>
+          <h2 id="projects-heading" class="section__title" data-i18n="sectionProjects">Featured Public Projects</h2>
+          <a class="section__meta" href="https://github.com/Asladdiin92?tab=repositories" target="_blank" rel="noopener noreferrer" data-i18n="allRepos">All repos →</a>
         </div>
-        <div id="projects-list" class="link-list">
-          <a class="link-tile" href="https://github.com/Asladdiin92/ethio_it_exitprep" target="_blank" rel="noopener noreferrer"><div class="link-tile__main"><div class="link-tile__copy"><p class="link-tile__title">Ethio IT ExitPrep</p><p class="link-tile__desc">Offline-first Flutter exit-exam study client for Ethiopian B.Sc. IT students.</p></div></div></a>
-          <a class="link-tile" href="https://github.com/Asladdiin92/cipher-relay" target="_blank" rel="noopener noreferrer"><div class="link-tile__main"><div class="link-tile__copy"><p class="link-tile__title">CipherRelay</p><p class="link-tile__desc">Zero-dependency multi-device E2E encrypted messenger with SSE live push.</p></div></div></a>
-          <a class="link-tile" href="https://github.com/Asladdiin92/suuqakoo-releases" target="_blank" rel="noopener noreferrer"><div class="link-tile__main"><div class="link-tile__copy"><p class="link-tile__title">Suuqa-Koo Releases</p><p class="link-tile__desc">Official public Android APK releases, changelogs, and app screenshots.</p></div></div></a>
-        </div>
+        <div id="projects-list" class="link-list"></div>
       </section>
 
       <section class="section" aria-labelledby="socials-heading">
         <div class="section__head">
-          <h2 id="socials-heading" class="section__title">Connect &amp; Profiles</h2>
-          <span class="section__meta">Verified links</span>
+          <h2 id="socials-heading" class="section__title" data-i18n="sectionSocials">Connect &amp; Profiles</h2>
+          <span class="section__meta" data-i18n="verifiedLinks">Verified links</span>
         </div>
-        <div id="socials-grid" class="social-grid">
-          <a class="social-tile" href="https://github.com/Asladdiin92" target="_blank" rel="noopener noreferrer"><span class="social-tile__text"><span class="social-tile__label">GitHub</span><span class="social-tile__handle">Asladdiin92</span></span></a>
-          <a class="social-tile" href="mailto:asladdiinabduqaadir@gmail.com"><span class="social-tile__text"><span class="social-tile__label">Email</span><span class="social-tile__handle">asladdiinabduqaadir@gmail.com</span></span></a>
-        </div>
+        <div id="socials-grid" class="social-grid"></div>
         <div class="copy-bar">
           <span class="copy-bar__url">https://asladdiin92.github.io/</span>
-          <button id="copy-hub-btn" class="btn btn--ghost btn--sm copy-btn" type="button" data-copied="false"><span id="copy-hub-label">Copy Hub Link</span></button>
+          <div class="copy-bar__actions">
+            <button id="qr-open-btn-2" class="btn btn--ghost btn--sm" type="button">QR</button>
+            <button id="copy-hub-btn" class="btn btn--ghost btn--sm copy-btn" type="button" data-copied="false"><span id="copy-hub-label" data-i18n="copyHubLink">Copy Hub Link</span></button>
+          </div>
         </div>
       </section>
 
       <footer class="footer">
-        <p style="margin:0">Looking for the full interactive site? Visit <a href="https://www.asladin.me/" target="_blank" rel="noopener noreferrer">www.asladin.me</a></p>
-        <span class="footer__meta">Served via GitHub Pages · Zero-Downtime Backup Hub</span>
+        <p style="margin:0"><span data-i18n="footerLead">Looking for the full interactive site? Visit</span> <a href="https://www.asladin.me/" target="_blank" rel="noopener noreferrer">www.asladin.me</a></p>
+        <span class="footer__meta" data-i18n="footerMeta">Served via GitHub Pages · Zero-Downtime Backup Hub</span>
       </footer>
     </main>
+
+    <!-- Offline QR Share Modal -->
+    <div id="qr-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qr-title" hidden>
+      <div class="modal-card">
+        <div class="modal-head">
+          <h2 id="qr-title">Offline QR Code</h2>
+          <button id="qr-close" class="chip-btn" type="button" aria-label="Close QR modal">Close</button>
+        </div>
+        <div class="qr-tabs" role="tablist">
+          <button id="qr-tab-hub" class="chip-btn chip-btn--active" type="button" role="tab" aria-selected="true">Link Hub</button>
+          <button id="qr-tab-suuqa" class="chip-btn" type="button" role="tab" aria-selected="false">Suuqa-Koo</button>
+        </div>
+        <div id="qr-svg-box" class="qr-frame"></div>
+        <p id="qr-url-label" class="qr-url">https://asladdiin92.github.io/</p>
+      </div>
+    </div>
+
     <script src="./links.js" defer></script>
+    <script src="./qr.js" defer></script>
     <script src="./app.js" defer></script>
   </body>
 </html>

@@ -1,0 +1,150 @@
+{
+  "generatedAt": "2026-12-30T14:57:30.348Z",
+  "apps": {
+    "suuqakoo": {
+      "key": "suuqakoo",
+      "label": "Suuqa-Koo",
+      "repo": "Asladdiin92/suuqakoo-releases",
+      "portalUrl": "https://suuqakoo.asladin.me/",
+      "releasesPageUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases",
+      "available": true,
+      "releaseCount": 10,
+      "latestTag": "v1.4.5",
+      "latestReleaseDate": "2026-12-26T15:31:15Z",
+      "totalDownloads": 211,
+      "latestAsset": {
+        "name": "Suuqa-Koo-v1.4.5-release.apk",
+        "sizeBytes": 36373566,
+        "downloadCount": 64,
+        "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.4.5/Suuqa-Koo-v1.4.5-release.apk"
+      },
+      "history": [
+        {
+          "tag": "v1.4.5",
+          "name": "Suuqa-Koo v1.4.5",
+          "publishedAt": "2026-12-26T15:31:15Z",
+          "downloads": 64,
+          "sizeBytes": 36373566,
+          "assetName": "Suuqa-Koo-v1.4.5-release.apk",
+          "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.4.5/Suuqa-Koo-v1.4.5-release.apk",
+          "releaseUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/tag/v1.4.5",
+          "notes": "Dynamic Record Credit / Record Payment CTA across English, Afaan Oromoo, and Amharic; localized overdue and late-payment risk alerts; Afa..."
+        },
+        {
+          "tag": "v1.4.4",
+          "name": "Suuqa-Koo v1.4.4",
+          "publishedAt": "2026-12-24T22:24:16Z",
+          "downloads": 0,
+          "sizeBytes": 36373566,
+          "assetName": "Suuqa-Koo-v1.4.4-release.apk",
+          "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.4.4/Suuqa-Koo-v1.4.4-release.apk",
+          "releaseUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/tag/v1.4.4",
+          "notes": "What's New in v1.4.4"
+        },
+        {
+          "tag": "v1.4.3",
+          "name": "Suuqa-Koo v1.4.3",
+          "publishedAt": "2026-12-24T17:40:05Z",
+          "downloads": 9,
+          "sizeBytes": 36371142,
+          "assetName": "Suuqa-Koo-v1.4.3-release.apk",
+          "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.4.3/Suuqa-Koo-v1.4.3-release.apk",
+          "releaseUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/tag/v1.4.3",
+          "notes": "What's Fixed in v1.4.3"
+        },
+        {
+          "tag": "v1.4.2",
+          "name": "Suuqa-Koo v1.4.2",
+          "publishedAt": "2026-12-17T22:36:59Z",
+          "downloads": 53,
+          "sizeBytes": 36371142,
+          "assetName": "Suuqa-Koo-v1.4.2-release.apk",
+          "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.4.2/Suuqa-Koo-v1.4.2-release.apk",
+          "releaseUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/tag/v1.4.2",
+          "notes": "- Exact local due-date & payment promise alarms now fire on time and log into Beeksisoota (Alerts)."
+        },
+        {
+          "tag": "v1.4.1",
+          "name": "Suuqa-Koo v1.4.1",
+          "publishedAt": "2026-12-16T16:23:50Z",
+          "downloads": 12,
+          "sizeBytes": 36354758,
+          "assetName": "Suuqa-Koo-v1.4.1-release.apk",
+          "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.4.1/Suuqa-Koo-v1.4.1-release.apk",
+          "releaseUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/tag/v1.4.1",
+          "notes": "What's New in Suuqa-Koo v1.4.1 (versionCode 6)"
+        },
+        {
+          "tag": "v1.4.0",
+          "name": "Suuqa-Koo v1.4.0",
+          "publishedAt": "2026-12-14T16:36:07Z",
+          "downloads": 9,
+          "sizeBytes": 36314966,
+          "assetName": "Suuqa-Koo-v1.4.0-release.apk",
+          "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.4.0/Suuqa-Koo-v1.4.0-release.apk",
+          "releaseUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/tag/v1.4.0",
+          "notes": "English"
+        },
+        {
+          "tag": "v1.3.0",
+          "name": "Suuqa-Koo v1.3.0",
+          "publishedAt": "2026-12-13T00:28:29Z",
+          "downloads": 12,
+          "sizeBytes": 36196926,
+          "assetName": "Suuqa-Koo-v1.3.0-release.apk",
+          "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.3.0/Suuqa-Koo-v1.3.0-release.apk",
+          "releaseUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/tag/v1.3.0",
+          "notes": "English"
+        },
+        {
+          "tag": "v1.2.1",
+          "name": "Suuqa-Koo v1.2.1",
+          "publishedAt": "2026-12-11T20:20:09Z",
+          "downloads": 22,
+          "sizeBytes": 36051936,
+          "assetName": "Suuqa-Koo-v1.2.1-release.apk",
+          "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.2.1/Suuqa-Koo-v1.2.1-release.apk",
+          "releaseUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/tag/v1.2.1",
+          "notes": "English"
+        },
+        {
+          "tag": "v1.2.0",
+          "name": "Suuqa-Koo v1.2.0 (Pilot Release)",
+          "publishedAt": "2026-12-10T18:46:28Z",
+          "downloads": 27,
+          "sizeBytes": 36048448,
+          "assetName": "Suuqa-Koo-v1.2.0-release.apk",
+          "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.2.0/Suuqa-Koo-v1.2.0-release.apk",
+          "releaseUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/tag/v1.2.0",
+          "notes": "Suuqa-Koo v1.2.0 pilot release for testing the sideloaded APK update flow. Includes the offline-first merchant ledger, English/Afaan Orom..."
+        },
+        {
+          "tag": "v1.1.0",
+          "name": "Suuqa-Koo v1.1.0 (Pilot Release)",
+          "publishedAt": "2026-12-10T16:50:56Z",
+          "downloads": 3,
+          "sizeBytes": 36048444,
+          "assetName": "Suuqa-Koo-v1.1.0-release.apk",
+          "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.1.0/Suuqa-Koo-v1.1.0-release.apk",
+          "releaseUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/tag/v1.1.0",
+          "notes": "Suuqa-Koo v1.1.0 pilot Android APK. See the repository README for safe installation and update guidance."
+        }
+      ]
+    },
+    "portfolio": {
+      "key": "portfolio",
+      "label": "Asladdiin Portfolio",
+      "repo": "Asladdiin92/portfolio",
+      "portalUrl": "https://www.asladin.me/",
+      "releasesPageUrl": "https://github.com/Asladdiin92/portfolio/releases",
+      "available": false,
+      "releaseCount": 0,
+      "latestTag": null,
+      "latestReleaseDate": null,
+      "totalDownloads": 0,
+      "latestAsset": null,
+      "history": [],
+      "statusNote": "no-public-releases"
+    }
+  }
+}
