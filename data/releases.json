@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:53:51.951Z",
+  "generatedAt": "2026-12-31T04:43:17.068Z",
   "apps": {
     "suuqakoo": {
       "key": "suuqakoo",
@@ -11,11 +11,11 @@
       "releaseCount": 10,
       "latestTag": "v1.4.5",
       "latestReleaseDate": "2026-12-26T15:31:15Z",
-      "totalDownloads": 221,
+      "totalDownloads": 222,
       "latestAsset": {
         "name": "Suuqa-Koo-v1.4.5-release.apk",
         "sizeBytes": 36373566,
-        "downloadCount": 74,
+        "downloadCount": 75,
         "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.4.5/Suuqa-Koo-v1.4.5-release.apk"
       },
       "history": [
@@ -23,7 +23,7 @@
           "tag": "v1.4.5",
           "name": "Suuqa-Koo v1.4.5",
           "publishedAt": "2026-12-26T15:31:15Z",
-          "downloads": 74,
+          "downloads": 75,
           "sizeBytes": 36373566,
           "assetName": "Suuqa-Koo-v1.4.5-release.apk",
           "downloadUrl": "https://github.com/Asladdiin92/suuqakoo-releases/releases/download/v1.4.5/Suuqa-Koo-v1.4.5-release.apk",
