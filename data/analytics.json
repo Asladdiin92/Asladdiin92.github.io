@@ -1,70 +1,80 @@
 {
-  "generatedAt": "2026-12-31T23:03:07.946Z",
+  "generatedAt": "2027-01-01T04:57:58.191Z",
   "github": {
     "username": "Asladdiin92",
-    "publicRepos": 29,
-    "nonForkRepos": 20,
-    "totalStars": 33,
+    "publicRepos": 31,
+    "nonForkRepos": 22,
+    "totalStars": 31,
     "totalForks": 0,
     "followers": 25,
     "languages": [
       {
         "name": "JavaScript",
         "bytes": 2683196,
-        "percent": 47.8,
+        "percent": 41.1,
         "color": "#f1e05a"
       },
       {
         "name": "TypeScript",
-        "bytes": 1235836,
-        "percent": 22,
+        "bytes": 1853007,
+        "percent": 28.4,
         "color": "#3178c6"
       },
       {
         "name": "Python",
         "bytes": 872508,
-        "percent": 15.6,
+        "percent": 13.4,
         "color": "#3572a5"
+      },
+      {
+        "name": "C++",
+        "bytes": 318105,
+        "percent": 4.9,
+        "color": "#f34b7d"
       },
       {
         "name": "Dart",
         "bytes": 290073,
-        "percent": 5.2,
+        "percent": 4.4,
         "color": "#00b4ab"
       },
       {
         "name": "HTML",
-        "bytes": 215769,
-        "percent": 3.8,
+        "bytes": 217152,
+        "percent": 3.3,
         "color": "#e34c26"
       },
       {
         "name": "CSS",
-        "bytes": 157206,
-        "percent": 2.8,
+        "bytes": 158219,
+        "percent": 2.4,
         "color": "#663399"
       },
       {
         "name": "PLpgSQL",
         "bytes": 59465,
-        "percent": 1.1,
+        "percent": 0.9,
         "color": "#336791"
-      },
-      {
-        "name": "Java",
-        "bytes": 32452,
-        "percent": 0.6,
-        "color": "#b07219"
       }
     ],
     "topRepos": [
+      {
+        "name": "inventory-management-system",
+        "description": "",
+        "language": "C++",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2027-01-01T01:12:53Z",
+        "htmlUrl": "https://github.com/Asladdiin92/inventory-management-system",
+        "homepage": null
+      },
       {
         "name": "Asladdiin92.github.io",
         "description": "",
         "language": "JavaScript",
         "stars": 3,
         "forks": 0,
-        "pushedAt": "2026-12-31T13:47:18Z",
+        "pushedAt": "2026-12-31T23:34:19Z",
         "htmlUrl": "https://github.com/Asladdiin92/Asladdiin92.github.io",
         "homepage": "http:///Asladdiin92.github.io/"
       },
@@ -99,33 +109,31 @@
         "homepage": null
       },
       {
-        "name": "SaaS_Learning_Exit_Exam_Platform",
-        "description": "",
+        "name": "NetDesign",
+        "description": "NetDesign",
         "language": "TypeScript",
-        "stars": 3,
+        "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-11-16T19:48:16Z",
-        "htmlUrl": "https://github.com/Asladdiin92/SaaS_Learning_Exit_Exam_Platform",
-        "homepage": "https://saa-s-learning-exit-exam-platform.vercel.app"
-      },
-      {
-        "name": "ethio_it_exitprep",
-        "description": "",
-        "language": "Dart",
-        "stars": 3,
-        "forks": 0,
-        "pushedAt": "2026-11-09T22:35:39Z",
-        "htmlUrl": "https://github.com/Asladdiin92/ethio_it_exitprep",
+        "pushedAt": "2026-12-08T00:17:54Z",
+        "htmlUrl": "https://github.com/Asladdiin92/NetDesign",
         "homepage": null
       }
     ],
     "repoCatalog": [
       {
+        "name": "inventory-management-system",
+        "description": "",
+        "language": "C++",
+        "stars": 0,
+        "pushedAt": "2027-01-01T01:12:53Z",
+        "htmlUrl": "https://github.com/Asladdiin92/inventory-management-system"
+      },
+      {
         "name": "Asladdiin92.github.io",
         "description": "",
         "language": "JavaScript",
         "stars": 3,
-        "pushedAt": "2026-12-31T13:47:18Z",
+        "pushedAt": "2026-12-31T23:34:19Z",
         "htmlUrl": "https://github.com/Asladdiin92/Asladdiin92.github.io"
       },
       {
@@ -151,6 +159,14 @@
         "stars": 3,
         "pushedAt": "2026-12-26T15:31:14Z",
         "htmlUrl": "https://github.com/Asladdiin92/suuqakoo-releases"
+      },
+      {
+        "name": "NetDesign",
+        "description": "NetDesign",
+        "language": "TypeScript",
+        "stars": 0,
+        "pushedAt": "2026-12-08T00:17:54Z",
+        "htmlUrl": "https://github.com/Asladdiin92/NetDesign"
       },
       {
         "name": "SaaS_Learning_Exit_Exam_Platform",
@@ -325,7 +341,7 @@
         },
         {
           "weekStart": "2026-12-07",
-          "events": 7,
+          "events": 8,
           "pushes": 2
         },
         {
@@ -340,13 +356,13 @@
         },
         {
           "weekStart": "2026-12-28",
-          "events": 10,
-          "pushes": 5
+          "events": 11,
+          "pushes": 6
         }
       ],
-      "lastShippedRepo": "Asladdiin92.github.io",
-      "lastShippedUrl": "https://github.com/Asladdiin92/Asladdiin92.github.io",
-      "lastPushedAt": "2026-12-31T13:47:18Z"
+      "lastShippedRepo": "inventory-management-system",
+      "lastShippedUrl": "https://github.com/Asladdiin92/inventory-management-system",
+      "lastPushedAt": "2027-01-01T01:12:53Z"
     }
   },
   "uptime": [
@@ -356,7 +372,7 @@
       "url": "https://www.asladin.me/",
       "status": "online",
       "httpStatus": 200,
-      "latencyMs": 159
+      "latencyMs": 143
     },
     {
       "id": "suuqakoo",
@@ -364,16 +380,16 @@
       "url": "https://suuqakoo.asladin.me/",
       "status": "online",
       "httpStatus": 200,
-      "latencyMs": 1060
+      "latencyMs": 951
     },
     {
       "id": "portfolio-api",
       "label": "Portfolio API (Render)",
       "url": "https://portfolio-api-zc6g.onrender.com/api/health",
-      "status": "unreachable",
+      "status": "sleeping",
       "httpStatus": 503,
-      "latencyMs": 202,
-      "note": "suspended"
+      "latencyMs": 175,
+      "note": "cold-start or unavailable"
     }
   ]
 }
